@@ -4,7 +4,7 @@ class ShoppingCart:
 
     def add_item(self, name, price):
         if price <= 0:
-            return Falsew
+            return False
 
         self.items.append((name, price))
         return True
