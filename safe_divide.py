@@ -1,6 +1,6 @@
 def save_divide(a, b):
     try:
-        result = float(a)/float(b)
+        result = float(a) / float(b)
     except (ValueError, ZeroDivisionError):
         return None
     return result

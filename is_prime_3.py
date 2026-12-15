@@ -1,5 +1,6 @@
 # 2026-11-04 - Разминка: `is_prime(n)` по памяти
 
+
 def is_prime(n):
     if n < 2:
         return False

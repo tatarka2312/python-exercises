@@ -2,19 +2,21 @@
 
 text = input("Enter numbers: ")
 
+
 def split_numbers(text):
-    numbers = {'even': [], 'odd': []}
+    numbers = {"even": [], "odd": []}
     new_text = text.split()
     for number in new_text:
         if number.isdigit():
             if int(number) % 2 == 0:
-                numbers['even'].append(int(number))
+                numbers["even"].append(int(number))
             else:
-                numbers['odd'].append(int(number))
-    if not (numbers['even'] or numbers['odd']):
+                numbers["odd"].append(int(number))
+    if not (numbers["even"] or numbers["odd"]):
         return None
     else:
         return numbers
+
 
 output = split_numbers(text)
 

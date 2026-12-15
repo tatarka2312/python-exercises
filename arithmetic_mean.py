@@ -1,5 +1,6 @@
 # 2026-11-16 - Задача 50: среднее из файла ✅ (17:56–19:26)
 
+
 def arithmetic_mean(path):
     numbers = []
     with open(path, encoding="utf-8") as f:

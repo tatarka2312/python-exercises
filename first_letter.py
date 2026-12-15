@@ -2,6 +2,7 @@
 
 text = input("Enter your word or words: ")
 
+
 def first_letter(text):
     result = {}
     new_text = text.lower().split()
@@ -12,6 +13,7 @@ def first_letter(text):
             result[i[0]] = []
         result[i[0]].append(i)
     return result
+
 
 output = first_letter(text)
 print(output)

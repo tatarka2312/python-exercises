@@ -19,5 +19,3 @@ if result is None:
     print("Empty")
 else:
     print(result)
-
-

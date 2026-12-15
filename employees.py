@@ -21,6 +21,7 @@ class Manager(Employee):
     def __str__(self):
         return f"{self.name} (менеджер) — {self.salary} EUR/мес + бонус {self.bonus}"
 
+
 emp = Employee("Alex", 3000)
 mgr = Manager("Maria", 4500, 5000)
 

@@ -1,5 +1,6 @@
 # 2026-11-12 - Задача 48 — частота слов из файла (вечер, 20:00–20:06)
 
+
 def word_frequency(path):
     with open(path, encoding="utf-8") as f:
         s = f.read()

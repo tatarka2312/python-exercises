@@ -1,5 +1,6 @@
 # 2026-11-13 - Ход занятия 13.11 (13:41, перед отъездом): по желанию, час
 
+
 def most_common_word_max(path):
     frequency = word_frequency(path)
     if frequency is None:
@@ -8,9 +9,9 @@ def most_common_word_max(path):
     return leader, frequency[leader]
 
 
-result = most_common_word_max('names.txt')
+result = most_common_word_max("names.txt")
 
 if result is None:
-    print('Empty')
+    print("Empty")
 else:
     print(result[0], result[1])

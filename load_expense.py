@@ -2,10 +2,12 @@
 
 import json
 
+
 def load_expense(path):
     with open(path, "r", encoding="utf-8") as file:
         book = json.load(file)
     return book
+
 
 result = load_expense("expense.json")
 

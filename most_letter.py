@@ -2,6 +2,7 @@
 
 text = input("Enter your word or words: ")
 
+
 def most_letter(text):
     result = {}
     new_text = text.lower().split()
@@ -12,12 +13,13 @@ def most_letter(text):
             result[i[0]] = []
         result[i[0]].append(i)
     total_letter = 0
-    leader = 'a'
+    leader = "a"
     for letter, amount in result.items():
         if len(amount) > total_letter:
             leader = letter
             total_letter = len(amount)
     return leader, total_letter
+
 
 if most_letter(text) is None:
     print("No words")

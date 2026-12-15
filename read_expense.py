@@ -4,9 +4,11 @@ import json
 
 text = '{"item": "bread", "price": 3}'
 
+
 def read_expense(text):
     expense = json.loads(text)
     return expense
+
 
 result = read_expense(text)
 print(f"Item: {result['item']}")

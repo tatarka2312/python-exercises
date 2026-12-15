@@ -1,5 +1,6 @@
 # 2026-11-17 - Задача 52: `best_student(path)` ✅
 
+
 def best_student(path):
     result = total_scores(path)
     if not result:

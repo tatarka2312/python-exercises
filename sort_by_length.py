@@ -4,6 +4,7 @@ def sort_words(words):
     result = sorted(words, key=len, reverse=True)
     return result
 
+
 words = input("Enter your words: ").split()
 result = sort_words(words)
 if not result:

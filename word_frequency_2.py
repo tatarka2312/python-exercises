@@ -1,7 +1,8 @@
 # 2026-11-12 - Задача 49 — самое частое слово (20:07–20:24)
 
+
 def word_frequency(path):
-    with open(path, encoding='utf-8') as file:
+    with open(path, encoding="utf-8") as file:
         text = file.read().lower()
     words = text.split()
     if not words:
@@ -16,7 +17,7 @@ def most_common_word(path):
     frequency = word_frequency(path)
     if frequency is None:
         return None
-    leader = ''
+    leader = ""
     top_score = 0
     for word, count in frequency.items():
         if count > top_score:
@@ -25,9 +26,9 @@ def most_common_word(path):
     return leader, top_score
 
 
-result = most_common_word('names.txt')
+result = most_common_word("names.txt")
 
 if result is None:
-    print('Empty')
+    print("Empty")
 else:
     print(result[0], result[1])

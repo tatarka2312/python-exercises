@@ -1,5 +1,6 @@
 # 2026-11-09 - Оценка дня (10-балльная)
 
+
 def word_count(text):
     words = text.lower().split()
 

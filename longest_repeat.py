@@ -2,6 +2,7 @@
 
 number = input("Введите число: ")
 
+
 def longest_repeat(number):
     count = 1
     count_g = [1]
@@ -13,6 +14,7 @@ def longest_repeat(number):
             count_g.append(count)
             count = 1
     return count_g
+
 
 count_g = longest_repeat(number)
 print(f"Самая длинная серия: {max(count_g)}")

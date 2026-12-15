@@ -4,13 +4,13 @@ s = "Berlin Hamburg Bonn Bremen"
 
 
 def stars_with_b(s):
-    new_words=[]
-    words=s.split()
+    new_words = []
+    words = s.split()
     for word in words:
         if word[0] == "B":
             new_words.append(word)
     return new_words
 
 
-words=stars_with_b(s)
+words = stars_with_b(s)
 print(words)

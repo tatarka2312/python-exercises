@@ -1,5 +1,6 @@
 # 2026-11-11 - Задача 46: дневник ✅ (20:12, сам, с одной ошибкой по дороге)
 
+
 def add_note(text):
     with open("diary.txt", "a", encoding="utf-8") as f:
         f.write(f"{text}\n")

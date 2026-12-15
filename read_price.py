@@ -3,9 +3,12 @@
 import json
 
 text = '{"item": "apple", "price": 2}'
+
+
 def read_price(expense):
     text = json.loads(expense)
-    return text['price']
+    return text["price"]
+
 
 text = read_price(text)
 print(text)

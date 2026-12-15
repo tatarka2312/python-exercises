@@ -2,7 +2,9 @@
 
 number = input("Введите число: ")
 
+
 def max_digit(number):
     return max(number)
+
 
 print(max_digit(number))

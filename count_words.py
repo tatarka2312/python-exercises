@@ -2,12 +2,14 @@
 
 text = input("Введите ваши слова: ")
 
+
 def count_words(text):
     text = text.split()
     count = {}
     for i in text:
         count[i] = count.get(i, 0) + 1
     return count
+
 
 count = count_words(text)
 

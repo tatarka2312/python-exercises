@@ -3,6 +3,6 @@
 a = int(input("Введите число "))
 print(a)
 while a != 1:
-    a = a-1
+    a = a - 1
     print(a)
 print("Пуск!")

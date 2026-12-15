@@ -7,7 +7,7 @@ with open("shopping.txt", "w", encoding="utf-8") as f:
     f.write(f"3. {items[2]}\n")
 
 
-with open ("shopping.txt", encoding="utf-8") as f:
-    text=f.read()
+with open("shopping.txt", encoding="utf-8") as f:
+    text = f.read()
 
 print(text)

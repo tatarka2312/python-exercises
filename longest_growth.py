@@ -2,6 +2,7 @@
 
 number = input("Введите число: ")
 
+
 def longest_growth(number):
     count = 0
     count_g = [0]
@@ -13,6 +14,7 @@ def longest_growth(number):
             count_g.append(count)
             count = 0
     return count_g
+
 
 count_g = longest_growth(number)
 print(f"Самая длинная лестница: {max(count_g)}")

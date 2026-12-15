@@ -2,6 +2,7 @@
 
 number = input("Введите число: ")
 
+
 def count_even_odd(number):
     even_count = 0
     odd_count = 0
@@ -11,5 +12,6 @@ def count_even_odd(number):
         else:
             odd_count += 1
     return even_count, odd_count
+
 
 print(count_even_odd(number))

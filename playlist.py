@@ -22,6 +22,6 @@ class Playlist:
 pl = Playlist("Road Trip")
 pl.add_track("Track A", 180)
 pl.add_track("Track B", 240)
-print(pl.add_track("Bad", -10))   # False
-print(pl.total_duration())        # 420
-print(pl.longest_track())         # Track B
+print(pl.add_track("Bad", -10))  # False
+print(pl.total_duration())  # 420
+print(pl.longest_track())  # Track B

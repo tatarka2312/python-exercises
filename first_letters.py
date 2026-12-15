@@ -1,5 +1,6 @@
 # 2026-11-16 - Разминка: `first_letters(s)` ✅
 
+
 def first_letters(s):
     s = s.split()
     letters = []

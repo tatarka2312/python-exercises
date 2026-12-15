@@ -17,13 +17,13 @@ class Thermostat:
 
 
 t = Thermostat(22)
-print(t)                # Термостат: 22°C
+print(t)  # Термостат: 22°C
 t.temperature = 25
-print(t)                # Термостат: 25°C
+print(t)  # Термостат: 25°C
 
 try:
     t.temperature = 45
 except ValueError as err:
     print("Ошибка:", err)
 
-print(t)                # осталось 25°C
+print(t)  # осталось 25°C
