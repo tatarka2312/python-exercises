@@ -1,0 +1,20 @@
+name: Python CI                    # имя проверки во вкладке Actions на GitHub
+
+on: [push, pull_request]           # запускать при каждом push и открытии PR
+
+jobs:
+  check:                           # имя задачи (job)
+    runs-on: ubuntu-latest         # чистый Linux-сервер на GitHub
+
+    steps:                         # шаги выполняются строго по очереди:
+      - uses: actions/checkout@v4  # 1. скачать твой код на этот сервер
+
+      - uses: actions/setup-python@v5  # 2. установить Python нужной версии
+        with:
+          python-version: "3.13"
+
+      - run: pip install pytest ruff   # 3. установить инструменты проверки
+
+      - run: ruff check library.py test_library.py wallet.py test_wallet.py  # 4. линтер
+
+      - run: pytest -v                 # 5. автотесты
